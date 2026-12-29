@@ -1,0 +1,10 @@
+# m4tdoa.github.io
+
+My projects page: https://m4tdoa.github.io
+
+The page reads my public repos from GitHub when someone visits, so new projects, releases and screenshots appear without editing it.
+
+- Add the topic `hide-from-site` to a repo to leave it out.
+- Add the topic `featured` to put it first.
+- Forks and archived repos are skipped.
+- `index.html` also holds a saved copy, used until GitHub answers.
