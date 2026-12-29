@@ -346,14 +346,15 @@ function draw(list) {
 
 /* ---------- Start ---------- */
 (async () => {
-  let copy = JSON.parse($('saved').textContent);
-  try { const c = JSON.parse(localStorage.getItem(KEY)); if (c && c.at > copy.at) copy = c } catch {}
+  let copy = JSON.parse($('saved').textContent), checked = 0;   // a first visit always asks GitHub
+  try { const c = JSON.parse(localStorage.getItem(KEY)); if (c && c.at > copy.at) { copy = c; checked = c.at } } catch {}
   const say = at => $('status').textContent = 'Checked with GitHub ' + ago(at);
   draw(copy.list); say(copy.at);
   // Arriving on a project link: go to it once the bands exist
   if (location.hash) try { document.getElementById(location.hash.slice(1))?.scrollIntoView() } catch {}
   const check = async () => {
-    if (document.hidden || Date.now() - copy.at < RECHECK_MINUTES * 6e4) return;
+    if (document.hidden || Date.now() - checked < RECHECK_MINUTES * 6e4) return;
+    checked = Date.now();
     try {
       copy = {at: Date.now(), list: await load(copy.list)};
       draw(copy.list);
