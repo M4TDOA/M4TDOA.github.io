@@ -1,0 +1,105 @@
+/* The look of every M4TDOA website. This page and all project sites load this file, so a change here shows everywhere.
+   One grid (5 + 7 columns), one spacing scale (multiples of 8), five text sizes. A site sets its own colours from its logo:
+   --bg and --fg for the page's colour and its text, --hot and --onhot for the main button, --fit for how wide its name is. */
+@font-face{font-family:Anybody;src:url(fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--sun:#ffc21a;--ink:#161412;--cream:#f2efe4;--sec:clamp(64px,9vw,120px);--big:clamp(32px,4vw,48px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--sun);color:var(--ink);font:18px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-family:Anybody,"Arial Black",sans-serif}
+h2{font-size:var(--big);line-height:1.05;font-weight:800;font-stretch:110%;letter-spacing:-.02em;overflow-wrap:break-word;text-wrap:balance}
+h3{font-size:18px;line-height:1.4;font-weight:700}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+img{display:block;max-width:100%}
+small,.small{font-size:15px;line-height:1.5}
+.lead{font-size:clamp(20px,2vw,24px);line-height:1.45;font-weight:600;text-wrap:pretty}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px)}
+.sec{padding-block:var(--sec)}
+.main{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:14px;background:var(--hot,var(--ink));color:var(--onhot,#fff);font-weight:700;text-decoration:none}
+.main:hover{filter:brightness(1.12)}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:32px}
+.act a:not(.main){display:inline-flex;align-items:center;min-height:48px;font-weight:600}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[hidden]{display:none!important}
+[tabindex="-1"]:focus{outline:none}
+
+/* Header: the name, four buttons, then the introduction */
+.hero{padding-bottom:clamp(32px,5vw,64px)}
+.hero h1{font-size:min(calc((100vw - 48px)/var(--fit,5.5)),calc(1200px/var(--fit,5.5)),218px);font-weight:900;font-stretch:125%;line-height:.86;letter-spacing:-.035em;margin:0 0 clamp(12px,1.2vw,20px) -.04em;padding-top:clamp(28px,3vw,44px);white-space:nowrap}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:clamp(32px,3.6vw,56px)}
+.nav a{display:flex;align-items:center;justify-content:center;min-height:52px;border:3px solid currentColor;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none}
+.nav a:hover{background:var(--fg,var(--ink));color:var(--bg,var(--sun))}
+
+/* Shared pieces */
+.paper{background:#fff;color:var(--ink);--hot:var(--ink);--onhot:#fff}
+.about{margin-top:16px;max-width:32em}
+.facts{display:flex;flex-wrap:wrap;gap:16px 32px;margin-top:40px;padding-top:16px;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);font-size:15px;line-height:1.5}
+.facts dt{opacity:.8}.facts dd{font-weight:700}
+.does{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px)}
+.does p{font-size:16px;line-height:1.55;margin-top:4px;opacity:.9}
+.rows>li{border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.rows>li:last-child{border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.end{background:var(--ink);color:var(--cream);--hot:var(--sun);--onhot:var(--ink);padding-bottom:32px;overflow:clip}
+.end .rows a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 24px;align-items:baseline;padding-block:20px;text-decoration:none}
+.end .rows b{font-size:20px;line-height:1.4}
+.end .rows a:hover b{text-decoration:underline}
+.end .rows span{font-size:16px;line-height:1.5;opacity:.85}
+.end .small{margin-top:var(--sec);opacity:.8}
+.end .small+.small{margin-top:8px}
+
+/* Form fields and choices */
+.input{width:100%;min-height:52px;padding:0 14px;border:2px solid #16141266;border-radius:14px;background:#fff;color:var(--ink);font:500 17px Figtree,system-ui,sans-serif}
+.keys{display:flex;flex-wrap:wrap;gap:8px}
+.keys button{display:flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid currentColor;border-radius:12px;background:none;color:inherit;font:600 16px Figtree,system-ui,sans-serif;cursor:pointer}
+.keys button[aria-pressed=true]{background:var(--fg,var(--ink));border-color:var(--fg,var(--ink));color:var(--bg,#fff)}
+button.main{border:0;font-family:inherit;font-size:inherit;cursor:pointer}
+
+/* Project sites */
+html.app{scroll-behavior:smooth}
+.app body{background:var(--bg);color:var(--fg)}
+.app .sec{scroll-margin-top:0}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:20px}
+.back{display:inline-flex;align-items:center;gap:12px;min-height:48px;margin-right:auto;padding:0 20px 0 8px;border-radius:14px;background:var(--sun);color:var(--ink);font-size:17px;font-weight:700;text-decoration:none}
+.back::before{content:"";flex:none;width:32px;height:32px;border-radius:8px;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 25V7h5l5 8 5-8h5v18h-5V15l-5 7-5-7v10z' fill='%23ffc21a'/%3E%3C/svg%3E") center/100%}
+.back:hover{filter:brightness(1.08)}
+.top .icon{width:56px;height:56px;border-radius:12px}
+.icon.soft{--fade:transparent 6%,#000 21%,#000 79%,transparent 94%;-webkit-mask:linear-gradient(var(--fade)),linear-gradient(90deg,var(--fade));-webkit-mask-composite:source-in;mask:linear-gradient(var(--fade)),linear-gradient(90deg,var(--fade));mask-composite:intersect}
+.app .hero h1{padding-top:clamp(20px,2vw,28px)}
+.shot{width:100%;height:auto;border-radius:12px}
+.paper .shot{outline:1px solid #16141224;outline-offset:-1px}
+.sun{background:var(--sun);color:var(--ink);--hot:var(--ink);--onhot:#fff}
+.brand{background:var(--bg);color:var(--fg)}
+.feat{align-items:center}
+.feat+.feat,.does+.split{margin-top:clamp(56px,7vw,88px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:clamp(32px,4vw,48px);counter-reset:n}
+.steps>li{counter-increment:n;border-top:3px solid currentColor;padding-top:16px}
+.steps>li::before{content:counter(n);display:block;margin-bottom:8px;font:800 var(--big)/1 Anybody,"Arial Black",sans-serif;font-stretch:110%}
+.steps p{font-size:16px;line-height:1.55;margin-top:4px}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+figcaption{margin-top:12px;font-weight:700}
+.rows summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font-weight:700;cursor:pointer;list-style:none}
+.rows summary::-webkit-details-marker{display:none}
+.rows summary::after{content:"+";font:700 28px/1 Anybody,sans-serif}
+.rows details[open] summary::after{content:"\2013"}
+.rows details p{max-width:36em;padding-bottom:20px;font-size:16px;line-height:1.55}
+.rows .line{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:0 24px;padding-block:16px}
+.rows .line span{font-size:16px;line-height:1.55;opacity:.9}
+code{font:600 .9em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+
+@media(max-width:860px){
+  .split,.does{grid-template-columns:minmax(0,1fr)}
+  .does{gap:24px}
+  body{font-size:17px}
+  .hero h1{font-size:min(calc((100vw - 48px)/var(--fitm,var(--fit,5.5))),160px);white-space:normal}
+  .nav{display:flex;flex-wrap:wrap;gap:8px}
+  .nav a{flex:1 1 auto;min-height:48px;padding:0 6px;font-size:15px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){.end .rows a,.rows .line{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html.app{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

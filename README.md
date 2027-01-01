@@ -11,3 +11,7 @@ The page reads my public repos from GitHub when someone visits, so new projects,
 - Projects that are not public yet are listed in the `soon` block of `index.html`, with their pictures in `img/`. The real card replaces them once the repo is public.
 
 Made by [M4TDOA](https://github.com/M4TDOA) with [Claude](https://github.com/claude), an AI assistant by Anthropic.
+
+## One look for every site
+
+`ui.css` holds the fonts, spacing, buttons and sections used by this page and by every project site (Passband, Koannecta, AFFIC, Leonida Editor and Village Wand). Change it here and all of them follow. A new site only needs the stylesheet, its own colors on the `<html>` tag, and the **Back to M4TDOA** button. `ui.js` shows each project's newest release number.
