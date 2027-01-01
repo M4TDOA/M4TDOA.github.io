@@ -65,8 +65,8 @@ html.app{scroll-behavior:smooth}
 .app body{background:var(--bg);color:var(--fg)}
 .app .sec{scroll-margin-top:0}
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:20px}
-.back{display:inline-flex;align-items:center;gap:12px;min-height:48px;margin-right:auto;padding:0 20px 0 8px;border-radius:14px;background:var(--sun);color:var(--ink);font-size:17px;font-weight:700;text-decoration:none}
-.back::before{content:"";flex:none;width:32px;height:32px;border-radius:8px;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 25V7h5l5 8 5-8h5v18h-5V15l-5 7-5-7v10z' fill='%23ffc21a'/%3E%3C/svg%3E") center/100%}
+.back{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin-right:auto;padding:0 20px 0 12px;border-radius:14px;background:var(--sun);color:var(--ink);font:900 20px/1 Anybody,"Arial Black",sans-serif;font-stretch:125%;letter-spacing:-.03em;text-decoration:none}
+.back::before{content:"";flex:none;width:46px;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='194 -6 272 200'%3E%3Cg fill='none' stroke='%23161412' stroke-width='20' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='250' cy='50' r='42'/%3E%3Ccircle cx='410' cy='50' r='42'/%3E%3Cpath d='M244 178A92 92 0 1 1 416 178' fill='%23ffc21a'/%3E%3Cpath d='M286 112h.1M374 112h.1' stroke-width='28'/%3E%3Cpath d='M330 122v20' stroke-width='40'/%3E%3Cpath d='M206 180h248'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
 .back:hover{filter:brightness(1.08)}
 .top .icon{width:56px;height:56px;border-radius:12px}
 .icon.soft{--fade:transparent 6%,#000 21%,#000 79%,transparent 94%;-webkit-mask:linear-gradient(var(--fade)),linear-gradient(90deg,var(--fade));-webkit-mask-composite:source-in;mask:linear-gradient(var(--fade)),linear-gradient(90deg,var(--fade));mask-composite:intersect}

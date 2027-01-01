@@ -14,4 +14,4 @@ Made by [M4TDOA](https://github.com/M4TDOA) with [Claude](https://github.com/cla
 
 ## One look for every site
 
-`ui.css` holds the fonts, spacing, buttons and sections used by this page and by every project site (Passband, Koannecta, AFFIC, Leonida Editor and Village Wand). Change it here and all of them follow. A new site only needs the stylesheet, its own colors on the `<html>` tag, and the **Back to M4TDOA** button. `ui.js` shows each project's newest release number.
+`ui.css` holds the fonts, spacing, buttons and sections used by this page and by every project site (Passband, Koannecta, AFFIC, Leonida Editor and Village Wand). Change it here and all of them follow. A new site only needs the stylesheet, its own colors on the `<html>` tag, and the **M4TDOA** button with the koala (`class="back"`). `ui.js` shows each project's newest release number.
